@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Nevil 👋
 
-<!--
-**Nevil2001/Nevil2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a freelance Unity developer, building games since 2021. After studio roles in Surat and Bengaluru, I now partner directly with clients on mobile, VR, AR and browser games — from the first prototype to the store release.
 
-Here are some ideas to get you started:
+**What I work on**
+- 📱 Mobile games (Android / iOS)
+- 🥽 Meta Quest VR and AR installations
+- 🌐 WebGL multiplayer games in the browser
+- 🔧 Clean C#, weekly builds, performance passes on real devices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Find me**
+- 🎮 Portfolio: [nevilgadara.com](https://nevilgadara.com)
+- 💼 [Upwork](https://www.upwork.com/freelancers/~01c3cf944d83a9fc19) · [LinkedIn](https://www.linkedin.com/in/nevilgadara/)
+- ✉️ nevilgadara@gmail.com
+
+Most of my client work is private, so the activity graph tells more than the repo list. Happy to walk through past projects on a call.
