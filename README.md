@@ -1,6 +1,6 @@
 ## Hi, I'm Nevil 👋
 
-I'm a freelance Unity developer, building games since 2021. After studio roles in Surat and Bengaluru, I now partner directly with clients on mobile, VR, AR and browser games — from the first prototype to the store release.
+I'm a freelance Unity developer, building games since 2021. After studio roles in Surat and Bengaluru, I now partner directly with clients on mobile, VR, AR and browser games from the first prototype to the store release.
 
 **What I work on**
 - 📱 Mobile games (Android / iOS)
